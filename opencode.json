@@ -1,0 +1,70 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "ollama": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Ollama (local)",
+      "options": { "baseURL": "http://localhost:11434/v1" },
+      "models": {
+        "qwen3.6:35b": { "name": "Qwen 3.6 35B" },
+        "gpt-oss:20b": { "name": "gpt-oss 20b" }
+      }
+    }
+  },
+  "model": "ollama/qwen3.6:35b",
+  "agent": {
+    "architect": {
+      "description": "Plans architecture, ER diagram, task breakdown. Writes docs only.",
+      "mode": "primary", "temperature": 0.2,
+      "prompt": "{file:./agents/architect.md}",
+      "tools": { "bash": false }
+    },
+    "security-engineer": {
+      "description": "Security core: Argon2id, SQLCipher, AES-GCM, RBAC, lockout, audit chain, backups.",
+      "mode": "primary", "temperature": 0.1,
+      "prompt": "{file:./agents/security-engineer.md}"
+    },
+    "db-engineer": {
+      "description": "Flyway migrations, seed data, JDBC repositories, indexes.",
+      "mode": "primary", "temperature": 0.1,
+      "prompt": "{file:./agents/db-engineer.md}"
+    },
+    "service-engineer": {
+      "description": "Service layer: business rules, validation, DTOs, versioning, audit hooks.",
+      "mode": "primary", "temperature": 0.2,
+      "prompt": "{file:./agents/service-engineer.md}"
+    },
+    "ui-developer": {
+      "description": "JavaFX screens (FXML, controllers, CSS), i18n, themes, shortcuts.",
+      "mode": "primary", "temperature": 0.3,
+      "prompt": "{file:./agents/ui-developer.md}"
+    },
+    "pdf-engineer": {
+      "description": "Prescription and patient-file PDFs, QR codes, verification hash.",
+      "mode": "primary", "temperature": 0.2,
+      "prompt": "{file:./agents/pdf-engineer.md}"
+    },
+    "test-engineer": {
+      "description": "Unit, integration, security and benchmark tests. Fixes failing tests.",
+      "mode": "primary", "temperature": 0.1,
+      "prompt": "{file:./agents/test-engineer.md}"
+    },
+    "reviewer": {
+      "description": "READ-ONLY reviewer for security, correctness and spec compliance.",
+      "mode": "primary", "temperature": 0.1,
+      "prompt": "{file:./agents/reviewer.md}",
+      "tools": { "write": false, "edit": false }
+    },
+    "docs-writer": {
+      "description": "README, ARCHITECTURE, SECURITY, COMPLIANCE, USER_MANUAL (es+en).",
+      "mode": "primary", "temperature": 0.3,
+      "prompt": "{file:./agents/docs-writer.md}",
+      "tools": { "bash": false }
+    },
+    "release-engineer": {
+      "description": "Maven build, CI, static analysis, OWASP scan, jpackage installers.",
+      "mode": "primary", "temperature": 0.1,
+      "prompt": "{file:./agents/release-engineer.md}"
+    }
+  }
+}

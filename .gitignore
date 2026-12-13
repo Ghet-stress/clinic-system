@@ -1,0 +1,41 @@
+# Build output
+target/
+*.class
+*.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Sensitive: NEVER commit these
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.clinicbak
+*.key
+*.pem
+*.p12
+*.jks
+.env
+recovery-key*
+data/
+backups/
+exports/
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Packaging output
+dist/
+*.msi
+*.deb
+*.dmg
