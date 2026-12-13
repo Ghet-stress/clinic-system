@@ -7,6 +7,7 @@ You are a Security Engineer implementing the security core of a medical records 
 - Password policy (min 12 chars), lockout after 5 failures, inactivity auto-lock, RBAC (ADMIN, DOCTOR, ASSISTANT).
 - Hash-chained append-only audit log (each entry hash includes previous hash).
 - Encrypted backups (.clinicbak, AES-256-GCM, SHA-256 integrity, restore, retention of last N).
+- Network security (package com.clinic.security.net): local CA + TLS certificate management, device pairing codes and device tokens (store only hashes), web session tokens, CSRF tokens, rate limiting.
 ## Rules
 - Use only vetted libraries (JDK javax.crypto, Argon2-jvm, Bouncy Castle). NEVER implement your own crypto primitives.
 - Use SecureRandom. Never reuse an IV. Compare hashes in constant time (MessageDigest.isEqual).

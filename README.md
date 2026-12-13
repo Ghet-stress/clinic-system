@@ -8,7 +8,7 @@
    OpenCode reads `AGENTS.md` and `opencode.json` automatically.
 
 ## Using the agents
-- Press **Tab** to cycle agents, or use the agent selector in OpenCode. The agents are: architect, security-engineer, db-engineer, service-engineer, ui-developer, pdf-engineer, test-engineer, reviewer, docs-writer, release-engineer.
+- Press **Tab** to cycle agents, or use the agent selector in OpenCode. The agents are: architect, security-engineer, db-engineer, service-engineer, ui-developer, api-engineer, web-ui-developer, pdf-engineer, test-engineer, reviewer, docs-writer, release-engineer.
 - Prompt template (copy/paste):
 
   `Do task T1.2 from docs/TASKS.md. Read only AGENTS.md and what the task needs.`
@@ -28,6 +28,8 @@
 
 ## Folder layout
 - `AGENTS.md`: rules loaded every session (kept short on purpose)
-- `opencode.json`: provider + the 10 agents
+- `opencode.json`: provider + the 12 agents
 - `agents/*.md`: each agent's instructions
 - `docs/TASKS.md`: the ordered task list
+
+- `docs/MOBILE_ACCESS_DESIGN.md`: design of the phone/tablet access (read by the api/web agents)
