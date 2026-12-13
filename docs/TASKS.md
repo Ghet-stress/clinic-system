@@ -9,7 +9,7 @@ Mobile/tablet access (Android) is Phase 4B. Read docs/MOBILE_ACCESS_DESIGN.md fo
 - [ ] T0.1 **[you]** Save the full spec as docs/SPEC.md. Run `git init`. Open OpenCode in this folder.
 - [ ] T0.2 **[architect]** Create the Maven skeleton: pom.xml (Java 21, all dependencies pinned), package folders, empty App main class. Done when `mvn -q compile` passes.
 - [ ] T0.3 **[architect]** Write docs/ARCHITECTURE.md with the Mermaid layer diagram.
-- [ ] T0.4 **[architect]** Write the ER diagram (Mermaid) from spec section 4 into docs/ARCHITECTURE.md.
+- [x] T0.4 **[architect]** Write the ER diagram (Mermaid) from spec section 4 into docs/ARCHITECTURE.md.
 - [ ] T0.5 **[architect]** Define Java interfaces for security, audit, repositories, and services (signatures only) in the right packages.
 - [ ] T0.6 **[architect]** Refine this task list if the plan changed; write docs/DECISIONS.md.
 - [ ] T0.7 **[architect]** Add the `api` package and `resources/web` folder to the skeleton; add the api layer to the Mermaid diagram in docs/ARCHITECTURE.md; add Javalin + Jackson (pinned) to pom.xml. Done when `mvn -q compile` passes.
